@@ -1,14 +1,14 @@
 {
- "series_contadas": 7,
- "fotos": 7,
- "clientes": 5,
- "ultima_lectura": "2026-12-01T20:00:33.000Z",
+ "series_contadas": 10,
+ "fotos": 10,
+ "clientes": 8,
+ "ultima_lectura": "2026-12-01T20:13:41.000Z",
  "por_dia": [
   {
    "dia": "2026-12-01",
-   "series_nuevas": 7,
-   "fotos": 7
+   "series_nuevas": 10,
+   "fotos": 10
   }
  ],
- "publicado_en": "2026-12-01T20:11:14.428Z"
+ "publicado_en": "2026-12-01T20:26:18.756Z"
 }
