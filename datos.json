@@ -1,8 +1,8 @@
 {
- "series_contadas": 896,
- "fotos": 1144,
- "clientes": 538,
- "ultima_lectura": "2026-12-10T20:09:33.000Z",
+ "series_contadas": 922,
+ "fotos": 1179,
+ "clientes": 543,
+ "ultima_lectura": "2026-12-10T20:25:36.000Z",
  "por_dia": [
   {
    "dia": "2026-12-01",
@@ -46,9 +46,9 @@
   },
   {
    "dia": "2026-12-10",
-   "series_nuevas": 96,
-   "fotos": 139
+   "series_nuevas": 122,
+   "fotos": 174
   }
  ],
- "publicado_en": "2026-12-10T20:11:13.084Z"
+ "publicado_en": "2026-12-10T20:26:13.211Z"
 }
